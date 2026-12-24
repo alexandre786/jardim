@@ -6,6 +6,12 @@
       <description>Últimas 10 notas on Jardim Digital</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Testando fotos</title>
+    <link>https://alexandre786.github.io/jardim/testes/testando-fotos</link>
+    <guid>https://alexandre786.github.io/jardim/testes/testando-fotos</guid>
+    <description><![CDATA[ Vamos ver: mesma coisa. Se eu continuar escrevendo passa. ]]></description>
+    <pubDate>Thu, 24 Dec 2026 01:12:54 GMT</pubDate>
+  </item><item>
     <title>Jardim Digital</title>
     <link>https://alexandre786.github.io/jardim/</link>
     <guid>https://alexandre786.github.io/jardim/</guid>
@@ -25,8 +31,8 @@
     <pubDate>Thu, 24 Dec 2026 00:45:17 GMT</pubDate>
   </item><item>
     <title>Um teste rápido</title>
-    <link>https://alexandre786.github.io/jardim/um-teste-r%C3%A1pido</link>
-    <guid>https://alexandre786.github.io/jardim/um-teste-r%C3%A1pido</guid>
+    <link>https://alexandre786.github.io/jardim/testes/um-teste-r%C3%A1pido</link>
+    <guid>https://alexandre786.github.io/jardim/testes/um-teste-r%C3%A1pido</guid>
     <description><![CDATA[ Alexandre Costa e Silva A mente infere mundos habitáveis A experiência humana emerge da interação entre o organismo e seu ambiente, em um processo contínuo de construção de sentido. ]]></description>
     <pubDate>Wed, 23 Dec 2026 03:00:00 GMT</pubDate>
   </item><item>
@@ -34,19 +40,25 @@
     <link>https://alexandre786.github.io/jardim/tags/cogni%C3%A7%C3%A3o</link>
     <guid>https://alexandre786.github.io/jardim/tags/cogni%C3%A7%C3%A3o</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 01:08:52 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 01:13:03 GMT</pubDate>
   </item><item>
     <title>epistemologia</title>
     <link>https://alexandre786.github.io/jardim/tags/epistemologia</link>
     <guid>https://alexandre786.github.io/jardim/tags/epistemologia</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 01:08:52 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 01:13:03 GMT</pubDate>
   </item><item>
     <title>Sumário de Tags</title>
     <link>https://alexandre786.github.io/jardim/tags/</link>
     <guid>https://alexandre786.github.io/jardim/tags/</guid>
     <description><![CDATA[  ]]></description>
-    <pubDate>Thu, 24 Dec 2026 01:08:52 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 01:13:03 GMT</pubDate>
+  </item><item>
+    <title>Testes</title>
+    <link>https://alexandre786.github.io/jardim/testes/</link>
+    <guid>https://alexandre786.github.io/jardim/testes/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Thu, 24 Dec 2026 01:13:03 GMT</pubDate>
   </item>
     </channel>
   </rss>
