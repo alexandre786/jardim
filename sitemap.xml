@@ -47,6 +47,9 @@
     <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/erro-de-medida</loc>
     <lastmod>2026-12-24T21:22:02.610Z</lastmod>
   </url><url>
+    <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/escore-t</loc>
+    <lastmod>2026-12-25T11:22:29.767Z</lastmod>
+  </url><url>
     <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/escore-bruto</loc>
     <lastmod>2026-12-24T20:47:07.104Z</lastmod>
   </url><url>
@@ -125,6 +128,9 @@
     <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/teoria-de-resposta-ao-item</loc>
     <lastmod>2026-12-24T21:09:30.388Z</lastmod>
   </url><url>
+    <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/testagem-universal</loc>
+    <lastmod>2026-12-25T11:22:29.768Z</lastmod>
+  </url><url>
     <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/testagem-psicol%C3%B3gica</loc>
     <lastmod>2026-12-24T21:10:29.941Z</lastmod>
   </url><url>
@@ -136,6 +142,18 @@
   </url><url>
     <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/validade-aparente</loc>
     <lastmod>2026-12-24T21:00:56.228Z</lastmod>
+  </url><url>
+    <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/validade</loc>
+    <lastmod>2026-12-25T11:22:29.768Z</lastmod>
+  </url><url>
+    <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/vari%C3%A1vel-latente</loc>
+    <lastmod>2026-12-25T11:22:29.769Z</lastmod>
+  </url><url>
+    <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/vari%C3%A1vel-observada</loc>
+    <lastmod>2026-12-25T11:22:29.769Z</lastmod>
+  </url><url>
+    <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/vari%C3%A1vel</loc>
+    <lastmod>2026-12-25T11:22:29.770Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/marco-legal/cfp---guia-intelig%C3%AAncia-artificial-na-psicologia-(2025)</loc>
     <lastmod>2026-12-24T21:26:53.919Z</lastmod>
@@ -207,104 +225,104 @@
     <lastmod>2026-12-24T00:45:17.692Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/</loc>
-    <lastmod>2026-12-24T21:19:35.513Z</lastmod>
+    <lastmod>2026-12-25T11:21:07.426Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/conceitos-de-avalia%C3%A7%C3%A3o-psicol%C3%B3gica/</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/marco-legal/</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/norma-cfp</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/registro-documental</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/prontuario</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/documentos-psicologicos</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/redacao</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/deficiencia</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/capacitismo</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/tdic</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/pericia</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/judiciario</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/concurso-publico</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/avaliacao-psicologica</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/teleatendimento</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/pessoa-surda</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/libras</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/saude</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/etica</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/codigo-de-etica</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/psicoterapia</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/contrato</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/registro</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/satepsi</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/testes</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/saude-mental</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/trabalho</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/indice</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/lei</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/legislacao-federal</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/psicologia</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/conselho-federal-de-psicologia</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url><url>
     <loc>https://alexandre786.github.io/jardim/tags/</loc>
-    <lastmod>2026-12-24T21:27:29.706Z</lastmod>
+    <lastmod>2026-12-25T11:23:23.399Z</lastmod>
   </url></urlset>
