@@ -1,0 +1,23 @@
+---
+tipo: conceito
+Criado em: 2026-12-24 17:43
+publish: true
+---
+O desvio-padrão — abreviado como $DP$ ou, em publicações em língua inglesa, como $SD$ (_standard deviation_) — é uma medida [[Estatística|estatística]] de dispersão (variabilidade) que expressa o quanto, em média, os valores obtidos em uma [[Amostra]] se distanciam da [[Média aritmética|média amostral]]. Corresponde à raiz quadrada da [[Variância]] e é calculado a partir das diferenças entre cada escore observado e a média, conforme a fórmula amostral $DP = \sqrt{\frac{\Sigma (X - M)^2}{n - 1}}$. Por depender diretamente da média em sua composição matemática, seu emprego como medida de variabilidade deve ocorrer exclusivamente em conjunto com a média (e não com a [[Mediana]], que se associa ao [[Intervalo interquartil]]), não devendo ser confundido com o [[Erro padrão]], que mede a variabilidade de uma quantidade estimada.
+
+Na [[Normatização]] de [[Teste psicológico|testes psicológicos]], o desvio-padrão fundamenta a interpretação posicional dos escores na [[Curva normal]], na qual cerca de $68\%$ das observações situam-se entre $-1$ e $+1$ desvio-padrão da média e cerca de $95\%$ entre $-2$ e $+2$ desvios-padrão. Além disso, constitui a unidade de referência para a conversão de [[Escore bruto|escores brutos]] em [[Escore-padrão|escores-padrão]] — como o [[Escore z]] ($Z = \frac{X - M}{DP}$), o [[Escore T]] ($M = 50$, $DP = 10$), os [[Pontos ponderados]] ($M = 10$, $DP = 3$) e o [[QI]] ($M = 100$, $DP = 15$) — e integra o cálculo da [[Discriminação do item]] e do [[Erro padrão de mensuração]] ($SEM = DP\sqrt{1 - r_{xx}}$).
+
+---
+
+### Comentários pedagógicos
+
+- **Fundamentação e páginas no corpus:** Em _Psicometria e estatística aplicada à [[Neuropsicologia|neuropsicologia]] clínica_ (pp. 46–49), Laiss Bertola apresenta o cálculo passo a passo com o conjunto de dados $\{3, 4, 2, 4, 5\}$ ($M = 3,60$; $DP = 1,14$), explica as formas habituais de notação em manuais e artigos — $M\,(DP) = 3,60\,(1,14)$ ou $M \pm DP = 3,60 \pm 1,14$ — e alerta contra a confusão entre desvio-padrão ($DP$/$SD$) e erro-padrão ($SE$). Em _Psicometria: Teoria dos Testes na Psicologia e na Educação_ (p. 136), Luiz Pasquali utiliza o desvio-padrão do teste ($s_T = \sqrt{s_T^2}$) como denominador nos índices de correlação ponto-bisserial e bisserial para avaliar a discriminação dos itens.
+- **Cuidado clínico com curtose e não normalidade:** Bertola (pp. 55–56) mostra que alterações na curtose da distribuição impactam diretamente o desvio-padrão: curvas **leptocúrticas** (mais pontiagudas) tendem a ter desvios-padrão muito pequenos, fazendo com que oscilações naturais pareçam discrepâncias clínicas; já curvas **platicúrticas** (mais achatadas) apresentam desvios-padrão muito grandes, podendo mascarar variações clinicamente relevantes. Por isso, diante de distribuições assimétricas ou com alteração de curtose, a interpretação por média e desvio-padrão torna-se enganosa, sendo o [[Percentil]] a métrica mais segura.
+- **Limiares estatísticos vs. decisão diagnóstica:** Na clínica neuropsicológica, desvios-padrão negativos (como $-2,00$ $DP$ para desempenho estatisticamente raro em adultos e no QI $< 70$, ou $-1,50$ $DP$ em protocolos de rastreio para idosos) funcionam como balizas probabilísticas da distribuição populacional, mas nunca substituem a corroboração por queixas ecológicas, história clínica e observação comportamental.
+- **Diálogo epistemológico (não essencialismo):** Sob uma perspectiva construtivista e não essencialista, o desvio-padrão não mede a "instabilidade interna" de um traço ontológico, mas quantifica a **dispersão empírica de desempenhos** de uma amostra específica diante de uma tarefa padronizada; logo, sua magnitude depende tanto das características do instrumento e da [[Amostra normativa|amostra normativa]] quanto das condições situadas de realização da tarefa.
+- **Temas relacionados:**
+  - [[Curva normal]] — distribuição teórica na qual o desvio-padrão delimita intervalos de raridade estatística.
+  - [[Escore z]] e [[Escore T]] — escalas padronizadas expressas em unidades de desvio-padrão.
+  - [[Escore-padrão]] — família de conversões paramétricas dependentes de média e desvio-padrão.
+  - [[Erro de medida]] — base do erro-padrão de medida ($SEM = DP\sqrt{1 - r_{xx}}$).
+  - [[Percentil]] — alternativa mais segura quando assimetria ou curtose distorcem o desvio-padrão.

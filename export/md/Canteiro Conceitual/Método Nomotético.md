@@ -1,0 +1,26 @@
+---
+tipo: conceito
+Criado em: 2026-12-24 17:38
+publish: true
+aliases:
+  - método nomotético
+---
+O método nomotético (ou perspectiva nomotética — do grego *nómos*, "lei", e *thetikós* / *tithénai*, "estabelecer, propor") é uma abordagem de investigação e interpretação na [[Avaliação Psicológica]] e na [[Neuropsicologia]] que se baseia na escolha de medidas padronizadas com propriedades psicométricas adequadas para analisar sistematicamente o [[Comportamento observado]] e compará-lo a um referencial normativo populacional. Caracterizada por um viés predominantemente quantitativo, essa perspectiva enfatiza padrões gerais, tendências populacionais e informações estruturadas que servem de base para situar o desempenho de um indivíduo em relação a um grupo de referência — operacionalizado por meio de [[Escore-padrão|escores padronizados]], [[Percentil|percentis]] e [[Tabela normativa|tabelas normativas]].
+
+Na prática avaliativa, o método nomotético associa-se tipicamente ao uso de [[Teste psicológico|testes psicológicos]] psicométricos, escalas e inventários, oferecendo parâmetros objetivos que otimizam o tempo e permitem uma compreensão ampla do funcionamento do examinando. Contudo, embora as interpretações nomotéticas sejam válidas para uma grande proporção dos casos, não dão conta de todas as singularidades. Por isso, na [[Avaliação Psicológica]] clínica, o método nomotético articula-se de forma dinâmica ao [[Método idiográfico]] — voltado à compreensão qualitativa e aprofundada do sujeito em seu histórico, funcionamento individual e contexto — para formular hipóteses, contextualizar os escores obtidos e explicar eventuais incongruências.
+
+---
+
+### Comentários pedagógicos
+
+- **Fundamentação e articulação no corpus:** O _Compêndio de Avaliação Psicológica_ é a obra do corpus que sistematiza explicitamente o método nomotético, contrastando-o ao idiográfico em múltiplos capítulos (avaliação psicológica geral, neuropsicologia da leitura e escrita, avaliação da memória e transtornos mentais). Os autores destacam que, enquanto a testagem pura (como em concursos públicos ou avaliação para o trânsito) pode restringir-se à lógica quantitativa e comparativa, a avaliação psicológica clínica exige a integração dinâmica entre ambas as perspectivas ao longo de todo o processo (Primi, 2010; Seabra & Carvalho, 2014; Haase & Júlio-Costa, 2017). Além disso, o _Compêndio_ observa que a associação rígida entre testes psicométricos e abordagem nomotética (ou "nomológica") versus testes projetivos e abordagem idiográfica é problemática, pois instrumentos psicométricos padronizados também subsidiam análises idiográficas clínicas.
+- **Complementaridade clínica em neuropsicologia:** Em _Psicometria e [[Estatística|estatística]] aplicada à neuropsicologia clínica_ (pp. 31–32), Laiss Bertola reforça os limites da leitura estritamente nomotética ao apontar que resultados isolados de testes não conferem diagnóstico e que, em amostras de adultos saudáveis, é estatisticamente comum encontrar ao menos dois escores deficitários em baterias com vinte ou mais medidas sem que haja disfunção cerebral (risco de erro do tipo I), exigindo ponderação pelo contexto clínico e ecológico.
+- **Etimologia e origem filosófica:** O par *nomotético–idiográfico* foi cunhado pelo filósofo neokantiano [[Wilhelm Windelband]] em **1º de maio de 1894**, em seu discurso inaugural como reitor da Universidade de Estrasburgo (*Geschichte und Naturwissenschaft* — *História e Ciência Natural*), para distinguir ciências voltadas a estabelecer leis gerais (*nómos* + *tithénai*) daquelas dedicadas a descrever fenômenos singulares (*ídios* + *gráphein*). As fontes do corpus aplicam o par diretamente à avaliação e à clínica, sem retomar essa origem filosófica.
+- **Diálogo epistemológico (não essencialismo, Cognição 4E e [[Processamento Preditivo]]):** Sob uma perspectiva construtivista e não essencialista, o método nomotético não revela uma "essência" ou desvio intrínseco do sujeito, mas expressa uma **comparação estatística situada** entre o desempenho em uma tarefa padronizada e o de uma [[Amostra normativa]] específica. No trabalho com neurodesenvolvimento (como autismo, TDAH e altas habilidades), a heterogeneidade dos perfis cognitivos torna particularmente evidente o risco de reduzir a avaliação ao dado nomotético: sob a ótica da Cognição 4E e do Processamento Preditivo, variações no acoplamento com o ambiente de testagem, nas demandas sensoriais e comunicativas da tarefa ou nas estratégias preditivas do indivíduo exigem que a referência populacional seja sempre reinterpretada idiograficamente.
+- **Temas relacionados:**
+  - [[Método idiográfico]] — polo complementar que reinscreve o escore comparativo na singularidade e na história do sujeito.
+  - [[Articulação nomotético-idiográfica]] — integração dinâmica dos dois regimes ao longo de todo o processo avaliativo.
+  - [[Amostra normativa]] — grupo de referência contra o qual o desempenho individual é situado.
+  - [[Tabela normativa]] — ferramenta prática que converte escores brutos em [[Escore-padrão]] ou [[Percentil]].
+  - [[Padronização]] e [[Normatização]] — pré-requisitos técnicos que sustentam comparações populacionais válidas.
+  - [[Wilhelm Windelband]] — filósofo que cunhou o par *nomotético–idiográfico* em 1894.

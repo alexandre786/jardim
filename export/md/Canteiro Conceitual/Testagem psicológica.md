@@ -1,0 +1,26 @@
+---
+tipo: conceito
+Criado em: 2026-12-24 16:09
+publish: true
+aliases:
+---
+A testagem psicológica é um método de coleta e mensuração de dados psicológicos cuja principal ou exclusiva fonte de informação são os [[Teste psicológico|testes psicológicos]] — entendidos como procedimentos sistemáticos, padronizados e objetivos voltados a descrever ou mensurar [[Construto psicológico|construtos]] e variáveis psicológicas. Distingue-se da [[Avaliação Psicológica]] por possuir escopo mais restrito: enquanto a avaliação psicológica é um processo amplo e dinâmico que integra múltiplas fontes fundamentais e complementares de informação (como entrevistas, [[Anamnese]], observação comportamental, análise de documentos e testes, podendo inclusive prescindir destes últimos), a testagem psicológica pauta seus resultados especificamente nas informações obtidas por meio dos testes.
+
+Na prática profissional, a testagem psicológica pode integrar um processo de [[Avaliação Psicológica]] com o propósito de conferir maior eficiência (economia de tempo e custo) e objetividade à coleta de dados. Entretanto, a validade de seus resultados depende da qualidade psicométrica dos instrumentos — que exige evidências de [[Validade]], [[Fidedignidade]], [[Padronização]] e [[Normatização]] —, da observância rigorosa das instruções de aplicação e correção, da preservação das condições físicas e psicológicas do examinando e da qualificação técnica do psicólogo para interpretar os escores à luz do conhecimento psicológico. Como opera predominantemente sob o [[Método Nomotético]], a testagem isolada não substitui o julgamento clínico nem a integração contextual com outras fontes de informação.
+
+---
+
+### Comentários pedagógicos
+
+- **Fundamentação e páginas no corpus:**
+    - No _Compêndio de Avaliação Psicológica_ (Cap. 1, de Reppold, Zanini & Noronha; Cap. 9, de Faiad, Pasquali & Oliveira), estabelece-se a distinção conceitual entre avaliação psicológica, testagem, testes psicológicos e psicometria, articulando-a às diretrizes da [[CFP 009-2018 - Avaliação psicológica e SATEPSI (revogada)|Resolução CFP nº 09/2018]] (atualmente **revogada**) e do [[SATEPSI]]. O Cap. 9 situa o surgimento do que se identificou como testagem psicológica moderna na França, entre o fim do século XVIII e o início do século XIX.
+    - Em _Psicodiagnóstico_ (Hutz, Bandeira, Trentini & Krug, Orgs.), a distinção entre avaliação e testagem apoia-se na Cartilha sobre Avaliação Psicológica do CFP (2013, p. 13) e em Cohen, Swerdlik e Sturman (2014). A obra também retoma Urbina (2007) quanto à eficiência e objetividade dos testes, advertindo que o psicólogo não deve atuar como mero "testólogo" e que fatores como estado mental, uso de medicamentos ou falta de cooperação (como no contexto forense) repercutem diretamente na validade dos achados.
+    - Em _Instrumentação psicológica_ (pp. 17–19), Luiz Pasquali traça a gênese histórica dos testes psicológicos a partir de duas vertentes: a preocupação psicopedagógica e psiquiátrica francesa (Esquirol, Seguin, Binet e Simon) e a vertente experimentalista voltada às diferenças individuais (Galton e James McKeen Cattell, que cunhou a expressão _mental test_ em 1890), culminando na popularização da testagem coletiva durante a Primeira Guerra Mundial (baterias Alpha e Beta).
+- **Vigência normativa:** As referências do corpus às Resoluções CFP nº 002/2003 e [[CFP 009-2018 - Avaliação psicológica e SATEPSI (revogada)|nº 09/2018]] (ambas **revogadas**), bem como às Cartilhas do CFP (2007, 2013) e ao [[SATEPSI]], refletem o marco normativo vigente à época das publicações. Para a prática vigente no Brasil, consulte a norma sucessora no *Canteiro Legal*: [[CFP 031-2022 - Avaliação psicológica e SATEPSI|Resolução CFP nº 31/2022]].
+- **Diálogo epistemológico (Cognição 4E, [[Processamento Preditivo]] e não essencialismo):** O próprio corpus adverte contra o reducionismo técnico e contra a fantasia de "concretude" do fenômeno psicológico quando expresso por números. Sob uma epistemologia construtivista e não essencialista, a testagem psicológica não mede propriedades internas reificadas do sujeito; seus escores resultam de um acoplamento situado entre examinando, artefato padronizado e contexto de aplicação. Na clínica do neurodesenvolvimento (autismo, TDAH e altas habilidades), reduzir a avaliação à mera testagem ignora como demandas sensoriais, pragmáticas, atencionais ou estratégias compensatórias modulam o desempenho — aspecto que dialoga diretamente com os princípios da [[Testagem Universal]].
+- **Temas relacionados:**
+  - [[Avaliação Psicológica]] — processo amplo do qual a testagem é apenas um método possível (não obrigatório).
+  - [[Teste psicológico]] — instrumento padronizado utilizado na testagem.
+  - [[Método Nomotético]] — regime comparativo predominante na aplicação e interpretação isolada de testes.
+  - [[SATEPSI]] — sistema do CFP que regulamenta e certifica os testes liberados para uso profissional no Brasil.
+  - [[Testagem Universal]] — abordagem que repensa a testagem sob a ótica da acessibilidade e da diversidade humana.

@@ -1,0 +1,27 @@
+---
+tipo: conceito
+Criado em: 2026-12-25 08:48
+publish: true
+aliases:
+  - DIF
+---
+O funcionamento diferencial do item (DIF, do inglês *differential item functioning*) ocorre quando pessoas com níveis equivalentes em um mesmo [[Traço latente]] ($\theta$), mas pertencentes a grupos distintos — por exemplo, de diferentes tradições culturais, sociodemográficas ou condições corporais e cognitivas —, apresentam probabilidades diferentes de acertar ou endossar um determinado [[Item]] de um [[Teste psicológico]]. Trata-se de um indicador psicométrico de ausência de equivalência e de possível [[Viés do item]], comprometendo a [[Invariância de medida]] e a [[Validade]] das interpretações dos escores para os usos propostos na [[Avaliação Psicológica]].
+
+Na análise do DIF, distingue-se conceitualmente o viés de artefato da diferença real entre populações: quando dois grupos diferem na magnitude efetiva do construto medido, tem-se *impacto*; já quando a discrepância decorre de características do item — como formato, linguagem ou símbolos familiares apenas a um dos grupos —, configura-se o funcionamento diferencial. Para sua detecção, comparam-se as respostas de um grupo de referência e de um grupo focal condicionados ao nível de habilidade ou escore, empregando-se técnicas como o método de Mantel-Haenszel, regressão logística, métodos de [[Padronização|padronização]], testes qui-quadrado ($\chi^2$) e modelos da [[Teoria de Resposta ao Item]] (TRI), os quais verificam se os parâmetros de [[Dificuldade do item|dificuldade]] ($b$) e [[Discriminação do item|discriminação]] ($a$) permanecem estatisticamente equivalentes entre os grupos.
+
+Na construção e adaptação de instrumentos sob os princípios da [[Testagem Universal]], os estudos de DIF complementam etapas qualitativas prévias — como a [[Análise dos juízes]] e a [[Análise semântica]] — ao testar empiricamente se adaptações de formato e recursos de tecnologia assistiva preservam a comparabilidade dos itens entre pessoas com e sem deficiência.
+
+---
+
+### Comentários pedagógicos
+
+- **Fundamentação e páginas no corpus:**
+  - Em *[[Psicometria]]: Teoria dos Testes na Psicologia e na Educação* (Cap. 5, pp. 109 e 146–157, seção B.6 "Vieses de resposta"), Luiz Pasquali apresenta o DIF como tema central da psicometria moderna diante do uso transcultural de testes. Na p. 149, o autor formaliza a distinção entre **impacto** e **DIF**, ilustrando com a inadequação cultural de itens sobre carros e aviões para populações não ocidentais; nas pp. 150–152, detalha a estruturação em grupo focal e grupo de referência e compara os procedimentos de $\chi^2$, padronização, Mantel-Haenszel, regressão logística e TRI (comparação de $b$ e $a$ via qui-quadrado de Lord); na p. 157 (Tabela 5-12), sintetiza o DIF como o índice de [[Viés do item]] na "carteira de identidade" de cada item. A base conceitual da invariância dos parâmetros na TRI é tratada anteriormente no Cap. 4 (pp. 102–103).
+  - No *Compêndio de Avaliação Psicológica* (Cap. 6, "Testagem Universal: avaliação psicológica e pessoas com deficiência"), Cassandra Melo Oliveira e Carlos Henrique Sancineto da Silva Nunes posicionam os estudos de DIF na Etapa 5 do roteiro da [[Testagem Universal]] (análises quantitativas de comparabilidade entre grupos e formatos). Os autores exemplificam sua aplicação no estudo de Oliveira (2017) sobre um banco de itens de personalidade ($n = 1.228$, pessoas com e sem deficiência), no qual itens calibrados pelo modelo de resposta gradual de Samejima com valores moderados a altos ($|\text{DIF}| \ge 0,64$) foram sinalizados para exclusão e reanálise qualitativa, alcançando resultados promissores de invariância. A concepção contemporânea de [[Validade]] que sustenta a preocupação com vieses na interpretação dos escores consta no Cap. 2 do mesmo *Compêndio* (referenciando os *Standards* da AERA, APA e NCME, 2014).
+- **Diálogo epistemológico (não essencialismo, Cognição 4E e [[Processamento Preditivo]]):** O conceito de DIF oferece uma ponte direta entre o rigor psicométrico e uma epistemologia construtivista e não essencialista. Ao demonstrar que indivíduos com o mesmo nível estimado de traço latente respondem de modo distinto a um item conforme seu repertório cultural ou suas condições corporais e sensoriais, o DIF evidencia que o desempenho não é a expressão pura de uma essência interna, mas o resultado situado do acoplamento entre sujeito, artefato e contexto. Sob a lente da Cognição 4E e do Processamento Preditivo — especialmente relevante na clínica do autismo, do TDAH e das altas habilidades —, itens com exigências pragmáticas ambíguas, sobrecarga sensorial ou formatos pouco acessíveis operam como fontes de DIF potencial: produzem discrepâncias de escore que refletem barreiras do dispositivo de testagem, e não diferenças reais no construto investigado.
+- **Temas relacionados:**
+  - [[Testagem Universal]] — emprega análises de DIF para checar se adaptações e acessibilidade preservam a comparabilidade.
+  - [[Teoria de Resposta ao Item]] — permite comparar diretamente os parâmetros $b$ e $a$ entre grupo focal e de referência.
+  - [[Item]] — unidade individual na qual o funcionamento diferencial e o viés são detectados.
+  - [[Análise dos juízes]] e [[Análise semântica]] — etapas qualitativas prévias que complementam o teste estatístico de DIF.
+  - [[Validade]] — comprometida quando barreiras de formato produzem diferenças artificiais entre grupos.

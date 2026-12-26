@@ -1,0 +1,35 @@
+---
+tipo: conceito
+Criado em: 2026-12-25 15:05
+publish: true
+aliases:
+  - CTM
+  - Teoria Computacional Clássica da Mente
+  - CRUM
+---
+A Teoria Computacional da Mente (CTM — frequentemente chamada de *clássica*, CCTM, em sua versão simbólica, ou de *Compreensão Computacional-Representacional da Mente*, CRUM, em Paul Thagard) sustenta não apenas uma metáfora, mas a tese literal de que a mente é um sistema computacional cujos processos centrais são computações executadas sobre representações. Em sua formulação clássica, isso significa conceber o pensamento como manipulação de símbolos discretos e composicionais segundo regras sensíveis à sintaxe — o núcleo filosófico que sustentou o [[Cognitivismo representacional]] e a inteligência artificial simbólica.
+
+---
+
+### Comentários pedagógicos
+
+- **Ato I — A máquina de papel e o neurônio binário (1936–1950):** Em 1936–1937, [[Alan Turing]] formalizou a ideia de algoritmo por meio de um dispositivo imaginário — a máquina de Turing universal — capaz de ler, apagar e escrever símbolos em uma fita, simulando qualquer máquina cujas instruções fossem codificadas como entrada. Em 1950, propôs o Jogo da Imitação (Teste de Turing) como alternativa empírica à pergunta *"uma máquina pode pensar?"*. Como ressalva [[Margaret A. Boden]] (*Mind as Machine: A History of Cognitive Science*, trad. livre: *A mente como máquina*, 2006[^1]), Turing nunca afirmou que toda capacidade mental humana se reduz a uma máquina de Turing. Quando [[Warren McCulloch]] e [[Walter Pitts]] (1943) acoplaram esse formalismo a redes de neurônios binários — influenciando diretamente John von Neumann (1945) no desenho dos computadores eletrônicos —, abriu-se o caminho para pensar a mente independentemente de seus detalhes eletroquímicos.
+- **Ato II — A libertação do substrato e o "único jogo na cidade" (1967–1976):** Na filosofia da mente, Hilary Putnam (1967) deu forma ao *funcionalismo de máquina*: contra o behaviorismo lógico e contra a teoria da identidade cérebro-mente, defendeu que estados mentais são estados funcionais definidos por suas relações causais e dotados de *realizabilidade múltipla* (em tese, executáveis em cérebros humanos, silício ou organismos marcianos). Quando Ned Block e [[Jerry Fodor]] (1972) apontaram que autômatos finitos não dão conta da *produtividade* do pensamento (a infinidade de frases que podemos pensar), surgiram as duas peças-mestras da CTM clássica:
+  - Em 1975–1976, [[Allen Newell]] e [[Herbert A. Simon|Herbert Simon]] formularam a **[[Hipótese do Sistema de Símbolos Físicos]]**: um sistema de símbolos físicos possui os meios *necessários e suficientes* para a ação inteligente geral (coroando décadas iniciadas com o *Logic Theory Machine* e o *General Problem Solver*).
+  - Em 1975, Jerry Fodor publicou *The Language of Thought* (trad. livre: *A linguagem do pensamento*[^3]), acoplando a CTM à Teoria Representacional da Mente: pensar seria manipular sentenças em um código interno composicional e inato — o *"mentalês"* — por meio de um *"motor sintático"* sensível apenas à forma dos símbolos, mas capaz de preservar relações semânticas. Por anos, Fodor descreveu essa síntese como *"o único jogo na cidade"*.
+- **Ato III — As rachaduras e o contra-ataque (anos 1980–hoje):** O reinado clássico enfrentou três grandes assaltos:
+  1. *O [[Quarto Chinês]] ([[John Searle]], 1980/1992):* uma pessoa que não entende chinês, trancada em uma sala com um manual de regras em inglês, pode devolver ideogramas impecáveis sem compreender uma só palavra — sintaxe formal não basta para gerar semântica ou intencionalidade. Réplicas (dos sistemas, do robô e do simulador cerebral) tentaram ancorar o símbolo no sistema inteiro ou no corpo sensório-motor, mas Searle recusou até a simulação exata de sinapses.
+  2. *O problema do enquadramento e o pessimismo de Fodor:* John McCarthy e Patrick Hayes (1969) tropeçaram na explosão de axiomas triviais sobre o que *não* muda quando agimos no mundo cotidiano. Paradoxalmente, o próprio Fodor (1983, 2000, 2005, 2008) tornou-se um dos críticos mais duros da CTM ao argumentar que o raciocínio abdutivo e a cognição central dependem de propriedades *globais* (relevância, simplicidade), inacessíveis à computação turingiana estritamente *local*.
+  3. *A onda conexionista, dinâmica e 4E:* nos anos 1980, redes distribuídas (Rumelhart e McClelland, 1986; Smolensky, 1988) desafiaram os símbolos discretos, provocando o célebre debate de Fodor e Pylyshyn (1988) sobre *sistematicidade* (quem entende *"João ama Maria"* consegue entender *"Maria ama João"*). Nos anos 1990–2010, a [[Abordagem enativa]] (Varela, Thompson e Rosch, 1991), a [[Mente estendida]] (Clark e Chalmers, 1998) e os [[Sistemas dinâmicos|sistemas dinâmicos]] (van Gelder e Port, 1995; Thelen e Smith, 1994) atacaram o isolamento intracraniano do "modelo sanduíche".
+- **Divergências e recomposições:** A *Stanford Encyclopedia of Philosophy* adverte que nem mesmo a expressão *"a mente é uma máquina de Turing"* faz justiça à CTM contemporânea, pois defensores como Chalmers (2011) não exigem memória infinita nem processamento puramente serial. E Paul Thagard (no modelo de "materialismo integrativo") e [[Andy Clark]] (*Surfing Uncertainty*, trad. livre: *Surfando a incerteza*, 2015/2016[^2]) buscam recompor a ponte — seja expandindo a CRUM com corpo e emoção, seja reinterpretando modelos generativos do [[Processamento Preditivo]] como mecanismos orientados à ação incorporada.
+- **Temas relacionados:**
+  - [[Cognitivismo representacional]] — encarnação paradigmática da CTM clássica dentro da [[Ciência cognitiva]], estruturada em torno da metáfora do computador digital.
+  - [[Cibernética]] — raiz comum em McCulloch e Pitts (1943) antes da bifurcação entre computação simbólica discreta e dinâmica contínua de controle.
+  - [[Conexionismo]] — rival subsimbólico que substitui símbolos discretos por pesos distribuídos e travou o debate clássico da sistematicidade com Fodor e Pylyshyn.
+  - [[Cognição 4E]] — crítica frontal ao caráter desencarnado e ao "modelo sanduíche" herdados da CTM clássica.
+  - [[Processamento Preditivo]] — variante neurocomputacional probabilística que, segundo Clark (2015), tenta reconciliar modelos internos e ação incorporada.
+  - [[Amplo Modelo de Linguagem]] — reedição contemporânea da controvérsia do Quarto Chinês entre competência sintático-estatística e compreensão semântica.
+
+[^1]: Boden, M. A. (2006). *Mind as Machine: A History of Cognitive Science*. Oxford University Press. Edição em português não localizada; tradução livre do título: *A mente como máquina: uma história da ciência cognitiva*.
+[^2]: Clark, A. (2016). *Surfing Uncertainty: Prediction, Action, and the Embodied Mind*. Oxford University Press. https://doi.org/10.1093/acprof:oso/9780190217013.001.0001. Edição em português não localizada; tradução livre do título: *Surfando a incerteza: predição, ação e a mente incorporada*.
+[^3]: Fodor, J. A. (1975). *The Language of Thought*. Thomas Y. Crowell. Edição em português não localizada; tradução livre do título: *A linguagem do pensamento*.

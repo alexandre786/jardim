@@ -1,0 +1,20 @@
+---
+tipo: conceito
+Criado em: 2026-12-24 16:56
+publish: true
+---
+O teorema da representação é o princípio fundamental da [[Teoria da medida]] que estabelece a legitimidade epistemológica de representar atributos de fenômenos empíricos — objeto da ciência — por meio de símbolos numéricos — objeto da matemática. Postula que a passagem das operações empíricas de observação para uma representação numérica só é válida se a estrutura empírica do atributo investigado for preservada nas relações com as propriedades estruturais do sistema numérico. Esse procedimento exige [[Isomorfismo]] estrito (relação de um para um) entre os aspectos dos atributos empíricos e as propriedades básicas do número — identidade, ordem e aditividade —, devendo a medida resguardar ao menos as duas primeiras (identidade e ordem) e, preferencialmente, todas as três. Na [[Psicometria]], o problema da representação desdobra-se na exigência de demonstrar o isomorfismo entre a ordenação observada nos procedimentos empíricos ([[Item|itens]] e escores de um [[Teste psicológico]]) e a ordenação teórica do [[Traço latente]], fundamentando os diferentes [[Níveis de medida]] e articulando-se ao [[Teorema da unicidade]] e ao tratamento do [[Erro de medida]].
+
+---
+
+### Comentários pedagógicos
+
+- **Fundamentação e páginas no corpus:** Luiz Pasquali (_Instrumentação psicológica_, Cap. 3, pp. 57–59) apresenta o teorema da representação como um dos três problemas centrais da teoria da medida — ao lado da unicidade e do erro —, definindo-o como a exigência de preservar simultaneamente as propriedades estruturais do número e as características próprias dos atributos empíricos. O _Compêndio de Avaliação Psicológica_ (Cap. 2, citando Hauck-Filho, 2014) sintetiza o teorema como a condição segundo a qual a medida só é possível se a estrutura empírica daquilo que se quer medir for preservada nas relações com as propriedades do sistema numérico, distinguindo-o do [[Teorema da unicidade]] (Rossi, 2007), que trata da preservação dessas relações após transformações matemáticas.
+- **Desdobramento específico na Psicometria:** Em _Instrumentação psicológica_ (Cap. 5, pp. 107–108), Pasquali amplia a problemática da representação para a relação entre [[Traço latente]] e comportamento: como os processos psicológicos latentes não são diretamente observáveis, precisam ser representados em comportamentos organizados em [[Item|itens]], vinculando o teorema da representação à questão da [[Validade]].
+- **Diálogo epistemológico (representacionismo, realismo e não essencialismo):** O _Compêndio de Avaliação Psicológica_ registra em suas referências o debate entre as perspectivas representacionista e realista da medida psicológica (Hauck-Filho, 2014), sem desenvolvê-lo em detalhes nos trechos recuperados. Sob uma perspectiva construtivista e não essencialista, o teorema da representação esclarece que os números atribuídos em um teste (como um escore em escala ordinal ou intervalar) não "capturam" uma substância psíquica reificada, mas formalizam relações empíricas observadas sob condições padronizadas — sempre acompanhadas de variabilidade e [[Erro de medida]], o que Pasquali (p. 58) ilustra ao distinguir o número matemático (pontual e unívoco) do número estatístico da medida (um intervalo marcado pela variância).
+- **Temas relacionados:**
+  - [[Teoria da medida]] — campo axiomático no qual o teorema da representação é o pilar inaugural.
+  - [[Isomorfismo]] — relação estrutural estrita (identidade, ordem e aditividade) exigida pelo teorema.
+  - [[Erro de medida]] — explica por que o número na medida empírica é estatístico, e não pontual.
+  - [[Psicometria]] — aplicação do teorema à correspondência entre [[Traço latente]] e respostas em [[Item|itens]].
+  - [[Validade]] — problema psicométrico análogo ao da adequação da representação.

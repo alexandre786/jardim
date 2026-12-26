@@ -1,0 +1,23 @@
+---
+tipo: conceito
+Criado em: 2026-12-24 17:55
+publish: true
+---
+A operacionalização, na [[Psicometria]] e na [[Avaliação Psicológica]], é o processo teórico-metodológico de traduzir um [[Construto psicológico]] — previamente situado em uma [[Definição constitutiva]] e especificado em uma [[Definição operacional]] — em [[Item|itens]] concretos que compõem um [[Teste psicológico]]. No modelo de construção de instrumentos referentes a construto, integra o polo teórico (fase de construção do instrumento), utilizando como fontes a explicitação de categorias comportamentais, a literatura pertinente, a experiência do pesquisador e entrevistas para gerar tarefas ou afirmações empíricas de natureza verbal ou motora através das quais o [[Traço latente]] se manifesta.
+
+Por representar comportamentalmente processos latentes não observáveis diretamente, a operacionalização apoia-se no pressuposto do [[Isomorfismo]] entre o comportamento organizado em itens e o atributo investigado, constituindo etapa decisiva para a [[Validade]] da medida. Os itens produzidos nessa etapa antecedem a análise teórica — que verifica sua inteligibilidade ([[Análise semântica|análise semântica]]) e pertinência ao construto ([[Análise dos juízes|análise dos juízes]]) — e variam conforme as decisões conceituais adotadas sobre o fenômeno (como tratá-lo como estado ou traço, processo ou desfecho, estrutura unifatorial ou multifatorial).
+
+---
+
+### Comentários pedagógicos
+
+- **Fundamentação e localização no corpus:** Em _Instrumentação psicológica_ (Cap. 8, "Testes referentes a construto: teoria e modelo de construção", pp. 165–166, Figura 8.1), Luiz Pasquali posiciona a operacionalização como o **Passo 5** dos procedimentos teóricos, imediatamente posterior às definições constitutiva e operacional (Passo 4) e anterior à análise teórica e semântica dos itens (Passo 6), cujo produto é o instrumento piloto. Em _Psicometria: Teoria dos Testes na Psicologia e na Educação_ (Cap. 3, pp. 62–64; Cap. 5, pp. 106–107), o autor aprofunda o estatuto dos itens como tarefas empíricas de representação comportamental do traço latente, examinando parâmetros como modalidade, saturação, complexidade/dificuldade e discriminação.
+- **Pluralidade de operacionalizações e implicação clínica:** O _Compêndio de Avaliação Psicológica_ ilustra como um mesmo construto (por exemplo, a habilidade de _mindfulness_) admite diferentes operacionalizações conforme a teoria subjacente (unidimensional ou multifatorial, estado ou traço). Na clínica neuropsicológica, Laiss Bertola (_Psicometria e [[Estatística|estatística]] aplicada à [[Neuropsicologia|neuropsicologia]] clínica_, Princípio 1, p. 102) traduz essa exigência para a seleção de testes: se a queixa do examinando envolve dificuldade de _evocação_ espontânea na memória episódica, utilizar um instrumento que operacionalize a recuperação apenas por _reconhecimento_ gera incompatibilidade entre a hipótese clínica e o que o teste efetivamente mensura.
+- **Acessibilidade e Testagem Universal:** O _Compêndio de Avaliação Psicológica_ mostra ainda que a operacionalização em itens frequentemente desconsidera variações corporais e cognitivas humanas, criando barreiras para pessoas com deficiência; na [[Testagem Universal]], os itens são operacionalizados desde a origem para potencializar a acessibilidade sem distorcer o construto-alvo.
+- **Diálogo epistemológico (Cognição 4E, [[Processamento Preditivo]] e não essencialismo):** Sob uma perspectiva construtivista e não essencialista, operacionalizar um construto não significa "capturar" uma entidade interna pré-existente em formato de pergunta ou tarefa, mas **construir dispositivos situados de interação** que evocam [[Comportamento observado|comportamentos observáveis]] interpretáveis à luz de um modelo teórico. Pela lente da Cognição 4E e do Processamento Preditivo, a forma como um item é redigido ou apresentado — suas demandas verbais, motoras, sensoriais e pragmáticas — participa ativamente da produção da resposta; no autismo, no TDAH e nas altas habilidades, examinar _como_ o instrumento operacionalizou o construto evita confundir barreiras no formato da tarefa com déficit no processo cognitivo investigado.
+- **Temas relacionados:**
+  - [[Definição constitutiva]] e [[Definição operacional]] — etapas anteriores que especificam o que será traduzido em tarefas.
+  - [[Item]] — unidade empírica concreta produzida pela operacionalização.
+  - [[Análise semântica]] e [[Análise dos juízes]] — etapas imediatas de verificação teórica dos itens gerados.
+  - [[Testagem Universal]] — diretriz que integra acessibilidade já na fase de operacionalização.
+  - [[Validade]] — comprometida quando o formato da tarefa introduz barreiras alheias ao construto.

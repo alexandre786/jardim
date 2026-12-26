@@ -1,0 +1,26 @@
+---
+tipo: conceito
+Criado em: 2026-12-24 18:10
+publish: true
+aliases:
+  - Sistema de Avaliação de Testes Psicológicos
+---
+O SATEPSI (Sistema de Avaliação de Testes Psicológicos) é um sistema contínuo de avaliação, certificação e regulamentação dos [[Teste psicológico|testes psicológicos]] utilizados no Brasil, instituído pelo Conselho Federal de Psicologia (CFP) por meio da Resolução CFP nº 002/2003 e posteriormente atualizado pela Resolução CFP nº 09/2018. Gerido pela Comissão Consultiva em Avaliação Psicológica (CCAP) com apoio de pareceristas _ad hoc_, o sistema tem como objetivos regulamentar a área, analisar os requisitos psicométricos mínimos exigidos para os instrumentos, elaborar listas públicas de testes favoráveis e desfavoráveis e divulgar essas informações à categoria e à sociedade.
+
+Para receber parecer favorável ao uso profissional do psicólogo, o instrumento submetido ao SATEPSI deve apresentar estudos atualizados de [[Evidências de validade]], [[Fidedignidade|precisão]], [[Padronização]] e [[Normatização]] para a população brasileira, observando o prazo máximo de 15 anos de vigência a contar de sua aprovação — após o qual o teste torna-se desfavorável caso os estudos não sejam renovados. Na avaliação dos processos, o sistema pondera particularidades metodológicas conforme a natureza do instrumento, exigindo análise de [[Item|itens]] como condição mínima para testes psicométricos, sem aplicá-la nos mesmos moldes aos métodos projetivos.
+
+Em sua plataforma pública, o SATEPSI classifica os instrumentos em quatro categorias operacionais: **testes aprovados (favoráveis)**, liberados para uso profissional com indicação de [[Construto psicológico|construto]], público-alvo, faixa etária da [[Amostra normativa]] e datas de vencimento dos estudos; **instrumentos não privativos**, que não constituem testes psicológicos e podem compor a [[Avaliação Psicológica]] como fontes complementares; **testes desfavoráveis**, vedados para fins diagnósticos; e **testes não avaliados**, atestados como testes pela CCAP mas sem envio de manual para análise. O emprego profissional de testes sem parecer favorável no SATEPSI configura infração ética, ficando o uso de instrumentos desfavoráveis ou não avaliados restrito ao âmbito da pesquisa científica.
+
+---
+
+### Comentários pedagógicos
+
+- **Fundamentação no corpus:** A gênese, os objetivos, a estrutura de governança pela CCAP (Resolução CFP nº 03/2017) e as categorias do portal são detalhados no _Compêndio de Avaliação Psicológica_ (Cap. 1, de Reppold, Zanini & Noronha; Cap. 9, de Faiad, Pasquali & Oliveira; Cap. 15, de Serafini; Cap. 26, de Rueda). O sistema inspirou-se em diretrizes internacionais da _International Test Commission_ (ITC), da AERA, da APA, do NCME e da _Canadian Psychological Association_, sendo reconhecido internacionalmente como modelo pioneiro de certificação de testes. Em _Psicodiagnóstico_ (Hutz et al., Cap. 1 e Cap. 23), reforça-se a obrigação de o psicólogo consultar o SATEPSI antes da escolha dos instrumentos e restringir testes não aprovados à pesquisa.
+- **Vigência normativa:** As normas discutidas no corpus fundamentam-se na Resolução CFP nº 09/2018 (que revogou a Resolução nº 002/2003, nº 006/2004, nº 005/2012 e Notas Técnicas nº 01/2017 e 02/2017) e na Resolução CFP nº 03/2017. No *Canteiro Legal* deste Jardim, a regulamentação sucessora está resumida em [[CFP 031-2022 - Avaliação psicológica e SATEPSI|Resolução CFP nº 31/2022]] — que atualizou as diretrizes de avaliação psicológica e do SATEPSI — e os deveres éticos gerais encontram-se no [[CFP 010-2005 - Código de Ética Profissional do Psicólogo|Código de Ética Profissional do Psicólogo]].
+- **Diálogo epistemológico (não essencialismo, Cognição 4E e [[Processamento Preditivo]]):** O SATEPSI cumpre uma função regulatória essencial contra o uso indiscriminado de instrumentos precários, mas um parecer favorável certifica apenas que o artefato atende a parâmetros psicométricos mínimos em nível populacional — não lhe confere estatuto de oráculo diagnóstico. Sob uma perspectiva construtivista e não essencialista, cabe ao avaliador exercer sua autonomia técnico-científica para articular testes aprovados (fontes fundamentais) com [[Anamnese]], observação clínica e [[Método idiográfico]]. Na clínica do neurodesenvolvimento (autismo, TDAH e altas habilidades), pensar os processos cognitivos e o acoplamento situado sujeito–tarefa–ambiente evita que a conformidade normativa ao SATEPSI gere um reducionismo tecnicista.
+- **Temas relacionados:**
+  - [[Teste psicológico]] — objeto principal de avaliação e certificação do sistema.
+  - [[Avaliação Psicológica]] — processo amplo no qual testes favoráveis atuam como fontes fundamentais (não exclusivas).
+  - [[Evidências de validade]] e [[Fidedignidade]] — requisitos psicométricos mínimos exigidos para aprovação.
+  - [[Padronização]] e [[Normatização]] — garantem aplicabilidade e referencial populacional brasileiro atualizado.
+  - [[CFP 031-2022 - Avaliação psicológica e SATEPSI|Resolução CFP nº 31/2022]] — norma vigente que atualizou as diretrizes do SATEPSI.

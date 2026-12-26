@@ -1,0 +1,33 @@
+---
+tipo: conceito
+Criado em: 2026-12-26 08:56
+publish: true
+aliases:
+  - Radical Constructivism
+---
+Do latim *radix* ("raiz" — por romper pela base com a teoria clássica do conhecimento), o construtivismo radical é uma teoria do conhecer (*theory of knowing*) formulada por [[Ernst von Glasersfeld]] que abandona a exigência de que o saber espelhe uma realidade ontológica independente. Sintetiza-se em dois princípios (1984/1995): (1) o conhecimento não é recebido passivamente pelos sentidos ou pela comunicação, mas ativamente construído pelo sujeito; e (2) a função da cognição é adaptativa — voltada à [[Viabilidade|viabilidade]] — e serve à organização do mundo experiencial, não à descoberta de um ser "em si".
+
+---
+
+### Comentários pedagógicos
+
+- **Ato I — O impasse original (ceticismo e *verum-factum*):** Nos Caps. 1 e 2 de *Radical Constructivism: A Way of Knowing and Learning* (*Construtivismo Radical: Uma forma de conhecer e de aprender*, 1995)[^1], [[Ernst von Glasersfeld]] recupera uma linhagem que denuncia a impossibilidade lógica de verificar uma "correspondência" com o mundo independente do observador: **Giambattista Vico** (*De antiquissima Italorum sapientia*, trad. livre: *Da antiquíssima sabedoria dos italianos*, 1710[^2]; princípio *verum esse ipsum factum* — conhecemos racionalmente apenas o que nós mesmos construímos), **George Berkeley** (*A Treatise Concerning the Principles of Human Knowledge* / *Tratado sobre os Princípios do Conhecimento Humano*, 1710[^3] — só podemos comparar uma ideia com outra ideia, lido por von Glasersfeld de modo secular e instrumental) e **Immanuel Kant** (espaço e tempo como formas da intuição sensível, embora von Glasersfeld aponte no Cap. 2, p. 51, que Kant ainda não abandonou a busca pela verdade ontológica).
+- **Ato II — A virada "radical" contra o construtivismo "trivial":** No início dos anos 1970, muitos educadores nos Estados Unidos adotaram o rótulo "construtivista" aceitando apenas o primeiro princípio (o aprendiz constrói o saber), mas mantendo a meta tradicional de fazer essa construção espelhar um mundo pré-dado. Von Glasersfeld chamou essa postura de *construtivismo trivial* (Cap. 1, p. 18; Cap. 2, p. 51) e reservou o adjetivo **radical** para quem assume integralmente o segundo princípio — apoiado na epistemologia genética de **[[Jean Piaget]]** (*La construction du réel chez l'enfant* / *A construção do real na criança*, 1937, p. 311[^4]: *"a mente organiza o mundo organizando a si mesma"*) e na análise operacional de **Silvio Ceccato** (*Scuola Operativa Italiana*, que mostrou conceitos como operações da atenção, e não "coisas" armazenadas).
+- **Ato III — Críticas, divergências e pontes contemporâneas:**
+  - *Solipsismo e "vale-tudo":* diante da objeção de que o modelo negaria o mundo real (Cap. 1, p. 1), von Glasersfeld distingue niilismo ontológico de **agnosticismo epistemológico**. Não nega a existência do mundo nem dos outros, mas sustenta que o ambiente só se manifesta negativamente, por colisões (*clashes*) com restrições. Na Nota 19 do Cap. 2, responde a Matthews (1992, p. 186) que admitir restrições ônticas não restaura o realismo, pois elas delimitam apenas o *impossível*, sem revelar a forma das coisas "em si".
+  - *Popper e o realismo disposicional (tensão com a psicometria do Jardim):* no Cap. 1, von Glasersfeld critica o falsificacionismo de Karl Popper por usar "refutação" em dois sentidos — como inviabilidade instrumental e como prova de "falsidade" oposta a uma verdade ontológica metafísica. *(Lacuna do corpus: o notebook não trata diretamente do "realismo disposicional" de Luiz Pasquali invocado em notas psicométricas do Jardim, como [[Erro de medida]] e [[Definição constitutiva]]; essa tensão epistemológica permanece aberta e fecunda para a escrita autoral.)*
+  - *Construcionismo social (Kenneth Gergen):* Gergen criticou o foco no sujeito individual (*endógeno*) como resquício cartesiano, priorizando relações, linguagem e cultura (*exógeno*). Von Glasersfeld replicou que até "sociedade" e "outros" são modelos construídos por cada sujeito, redefinindo a objetividade como [[Intersubjetividade|intersubjetividade]] (construção de segunda ordem).
+  - *Convergência com biologia e neurociência:* articula-se diretamente com o [[Fechamento operacional]] e a [[Autopoiese]] ([[Humberto Maturana]] e [[Francisco Varela]]), com a [[Cibernética de segunda ordem|cibernética de segunda ordem]] ([[Heinz von Foerster]]) e com a Inferência Ativa no [[Processamento Preditivo]] ([[Karl Friston]]).
+- **Interface com `Canteiro Legal/` e a clínica:** Adotar uma postura construtivista radical impede reificar categorias diagnósticas ou escores numéricos como essências imutáveis — em sintonia com o caráter não estigmatizante e contextualizado exigido para o [[Laudo psicológico]] pela [[CFP 006-2019 - Elaboração de documentos escritos|Resolução CFP nº 06/2019]].
+- **Temas relacionados:**
+  - [[Viabilidade]] — critério central que substitui a verdade por correspondência no segundo princípio do construtivismo radical.
+  - [[Fechamento operacional]] — base biológica (Maturana e Varela) que impede a entrada direta de "representações" do exterior.
+  - [[Deriva natural]] — equivalente evolutivo proscritivo da crítica ao adaptacionismo otimizador.
+  - [[Processamento Preditivo]] — reinterpreta esquemas, perturbações e acomodação como modelos generativos, erros de predição e aprendizagem estrutural.
+  - [[Cibernética]] — matriz histórica das Conferências Macy e da virada de segunda ordem (inclusão do observador).
+  - [[Avaliação Psicológica]] — campo em que o construtivismo radical tensiona o realismo psicométrico e o essencialismo diagnóstico.
+
+[^1]: Glasersfeld, E. von. (1995). *Radical Constructivism: A Way of Knowing and Learning*. Falmer Press. https://doi.org/10.4324/9780203454220. Edição em português: Glasersfeld, E. von. (1996). *Construtivismo Radical: Uma forma de conhecer e de aprender* (F. Oliveira, Trad.). Instituto Piaget.
+[^2]: Vico, G. (1710). *De antiquissima Italorum sapientia ex linguae Latinae originibus eruenda*. Edição integral em português não localizada; tradução livre do título: *Da antiquíssima sabedoria dos italianos*.
+[^3]: Berkeley, G. (1710). *A Treatise Concerning the Principles of Human Knowledge*. Edição em português: Berkeley, G. (2010). *Tratado sobre os Princípios do Conhecimento Humano*. In *Obras filosóficas* (J. Conte, Trad.). Editora UNESP.
+[^4]: Piaget, J. (1937). *La construction du réel chez l'enfant*. Delachaux et Niestlé. Edição em português: Piaget, J. (1970). *A construção do real na criança* (Á. Cabral, Trad.). Zahar. (Também publicada pela Ática, 1996, trad. R. A. Vasques.)

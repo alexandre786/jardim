@@ -1,0 +1,24 @@
+---
+tipo: conceito
+Criado em: 2026-12-24 17:02
+publish: true
+---
+O erro de medida é a parcela de variabilidade presente em toda mensuração empírica que afasta o [[Escore observado]] da magnitude real do atributo investigado, constituindo uma característica intrínseca e inevitável de qualquer processo de medição. Na [[Teoria da medida]], expressa a impossibilidade de coincidência pontual absoluta entre o atributo medido e o instrumento, fazendo com que o número estatístico da medida represente um intervalo dotado de variabilidade, e não um ponto unívoco.
+
+Na [[Teoria Clássica dos Testes]] (TCT), o erro de medida — simbolizado por $E$ — corresponde à diferença entre o escore empírico ($T$) e o [[Escore verdadeiro]] ($V$), conforme as equações $T = V + E$ e $E = T - V$. O modelo clássico assume que os erros são aleatórios e independentes, com média igual a zero ($M_E = 0$), ausência de correlação com o escore verdadeiro ($r_{V,E} = 0$) e ausência de correlação entre erros cometidos em [[Teste paralelo|testes paralelos]] ($r_{E_i, E_j} = 0$).
+
+Quanto à sua origem, os erros dividem-se em erros de observação — abrangendo fontes instrumentais, pessoais do observador, sistemáticas (previsíveis e passíveis de controle experimental ou estatístico) e aleatórias (imprevisíveis e sem causa conhecida) — e erros de amostragem, decorrentes de vieses na seleção da amostra. Na [[Avaliação Psicológica]], fatores como estado transitório do examinando, [[Desejabilidade social]], condições ambientais, diferenças entre avaliadores e inadequações do próprio [[Teste psicológico]] atuam como fontes de erro que distanciam o escore obtido do escore verdadeiro. Na [[Análise fatorial]], a variância de erro ($e_j^2$) soma-se à variância específica ($s_j^2$) para compor a [[Unicidade]] do item, em oposição à [[Comunalidade]] ($h^2$). Na prática psicométrica e clínica, sua magnitude é expressa pelo [[Erro padrão de mensuração]], utilizado para construir [[Intervalo de confiança|intervalos de confiança]] e avaliar a [[Fidedignidade]] dos escores.
+
+---
+
+### Comentários pedagógicos
+
+- **Nuance classificatória no corpus:** Há uma diferença de escopo terminológico entre as fontes. No _Compêndio de Avaliação Psicológica_ (Cap. 2), os autores tendem a reservar a expressão "erros de medida" para os erros randomizados e imprevisíveis que não podem ser controlados pelo pesquisador, contrastando-os aos "erros sistematizados" (previsíveis, ligados a ambiente, aplicação e correção). Já Luiz Pasquali (_Instrumentação psicológica_, Cap. 3, pp. 73–75; _Psicometria: Teoria dos Testes na Psicologia e na Educação_, Cap. 2, pp. 46–49) adota o conceito de forma mais abrangente, reunindo erros instrumentais, pessoais, sistemáticos, aleatórios e de amostragem sob o quadro geral de "erros de medida", e recorrendo à teoria da probabilidade e aos eventos casualoides de Popper para tratar especificamente do erro aleatório.
+- **Aplicação clínica e controle da incerteza:** Em _Psicodiagnóstico_ (Hutz et al.), destaca-se como fatores clínicos — tais como impregnação medicamentosa, alteração do estado mental ou resistência e distorção intencional em contextos forenses — distorcem os achados e exigem manejo clínico para preservar a [[Validade|validade]]. Na [[Neuropsicologia|neuropsicologia]] clínica, Laiss Bertola (_Psicometria e [[Estatística|estatística]] aplicada à neuropsicologia clínica_, pp. 87 e 176) operacionaliza o erro por meio do erro-padrão de medida ($SEM = SD\sqrt{1 - r_{xx}}$), dos intervalos de confiança e do Índice de Mudança Confiável ($RCI$), evitando que oscilações dentro da margem esperada de erro em reavaliações sejam interpretadas como melhora ou piora clínica real.
+- **Diálogo epistemológico:** A distinção feita por Pasquali entre o número matemático (ponto absoluto) e o número estatístico da medida (intervalo marcado pela variância, inspirado nos "extremos de condensação" de Popper) converge diretamente com uma epistemologia construtivista e não essencialista: o escore nunca revela uma quantidade interna exata e isolada, mas uma estimativa probabilística situada em um contexto de observação.
+- **Temas relacionados:**
+  - [[Teoria Clássica dos Testes]] — formaliza o erro aleatório na equação $T = V + E$.
+  - [[Escore verdadeiro]] — estimativa ideal da qual o erro afasta o escore observado.
+  - [[Fidedignidade]] — propriedade que quantifica o quanto o escore reflete consistência frente ao erro.
+  - [[Comunalidade]] — complemento estatístico da parcela erro + especificidade na [[Análise fatorial]].
+  - [[Teoria da medida]] — fundamenta o número empírico como intervalo estatístico, nunca ponto absoluto.

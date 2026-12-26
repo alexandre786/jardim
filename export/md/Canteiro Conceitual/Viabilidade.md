@@ -1,0 +1,30 @@
+---
+tipo: conceito
+Criado em: 2026-12-26 08:54
+publish: true
+aliases:
+  - Viabilidade epistêmica
+  - Viabilidade ecológica
+---
+Do francês *viable* (associado ao latim *vita*, "vida" — aquilo que consegue manter-se vivo e em curso), a viabilidade designa o critério segundo o qual ações, esquemas e modelos são avaliados não por sua correspondência icônica (*match*) com uma realidade independente do observador, mas por seu encaixe funcional (*fit*) diante das restrições da experiência. Adotado no [[Construtivismo radical]] por [[Ernst von Glasersfeld]] para substituir a noção tradicional de "verdade como espelho", o termo opera em lógica negativa: um esquema é viável enquanto permite alcançar objetivos e evitar colisões (*clashes*), sem autorizar nenhuma inferência sobre como o mundo seria "em si".
+
+---
+
+### Comentários pedagógicos
+
+- **Ato I — Do espelho à chave (*match* vs. *fit*):** No Cap. 1 (*Growing up Constructivist*) de *Radical Constructivism: A Way of Knowing and Learning* (*Construtivismo Radical: Uma forma de conhecer e de aprender*, 1995)[^1], [[Ernst von Glasersfeld]] adota o termo biológico *viability* porque palavras como "adaptação" e "adequação" costumavam ser reduzidas a um utilitarismo raso. A virada epistemológica opõe **correspondência (*match*)** — que exigiria pontos idênticos entre representação e objeto, impossível sem sair da própria experiência — a **encaixe (*fit*)**, definido justamente pela *ausência* de atrito ou colisão (Cap. 2). Na metáfora da chave e da fechadura (presente no artigo de síntese *Construtivismo Radical e Inferência Ativa* do notebook), a chave não precisa parecer-se com a fechadura; precisa apenas operar dentro das restrições que ela impõe. No Cap. 3, von Glasersfeld distingue dois níveis desse instrumentalismo: um **sensório-motor** (utilitário, voltado ao equilíbrio e à ação) e um **da abstração reflexiva** (epistêmico, voltado à coerência não contraditória, economia e elegância de redes conceituais).
+- **Ato II — A realidade pela porta dos fundos (colisões e lógica negativa):** Contra a acusação de niilismo ontológico ou de "vale-tudo", o critério de viabilidade assume um **agnosticismo epistemológico**. O ambiente só se manifesta quando um esquema fracassa — quando colide (*clashes*) com uma restrição (*constraint*). Há aí uma assimetria lógica rigorosa (Caps. 3 e 8): o sucesso prova apenas que um esquema funcionou *até aqui* (incontáveis outros poderiam funcionar igualmente bem), enquanto a falha mostra que ele não se sustentou. Citando [[Warren McCulloch]] (1970, p. 154) — *"ter provado que uma hipótese é falsa é, de fato, o ápice do conhecimento"* —, von Glasersfeld sustenta que o mundo ôntico apenas delimita o *impossível*, nunca dita o que devemos construir dentro dessa margem.
+- **Ato III — Da biologia à física estatística (convergências e divergências):**
+  - *[[Humberto Maturana]] e [[Francisco Varela]] (viabilidade ecológica):* na [[Deriva natural]] e no [[Acoplamento estrutural]], a viabilidade é proscritiva e biológica — manter a organização viva ([[Autopoiese]]) sob [[Fechamento operacional]]. Von Glasersfeld explicita o complemento filosófico desse fechamento contra o solipsismo: estamos cognitivamente fechados, mas ontologicamente acoplados.
+  - *[[Karl Friston]] e [[Processamento Preditivo]] (viabilidade termodinâmica):* a Inferência Ativa formaliza a manutenção da viabilidade como minimização da Energia Livre Variacional — um limite tratável da surpresa ($-\ln P(o)$) — para resistir à entropia e manter-se em estados fenotípicos esperados. A literatura recente desdobra a viabilidade em três dimensões de resiliência: *inércia*, *elasticidade* (assimilação/homeostase) e *plasticidade* (acomodação/aprendizagem estrutural).
+  - *Divergências entre autores e limites do corpus:* críticos realistas apontam o *Argumento dos Milagres* (o sucesso da ciência exigiria correspondência verdadeira), frequentemente respondido na Inferência Ativa via *realismo estrutural*, mas recusado por von Glasersfeld. Já o construcionismo social (Kenneth Gergen) critica a primazia *endógena* (individual) do modelo de von Glasersfeld, que responde propondo uma **viabilidade de segunda ordem** ([[Intersubjetividade]]). Nota de fonte: nas passagens consultadas do livro, a metáfora clássica do "ladrão" (variante da chave-fechadura) não apareceu explicitamente, e a *viabilidade* não deve ser confundida com o uso corrente em documentos psicométricos ou jurídicos.
+- **Atenção terminológica — interface com `Canteiro Legal/`:** No Jardim, o termo `viável`/`viabilidade` aparece também em sentido **técnico-operacional e regulatório** em [[CFP 009-2024 - TDICs]] (*"avaliar a viabilidade e adequação das TDICs"*) e no [[CFP - Manual Orientativo de Registro e Elaboração de Documentos Psicológicos (2025)|Manual Orientativo (2025)]] (*"embora o registro em papel seja viável"*). Essas ocorrências jurídicas não remetem ao conceito epistemológico e não devem receber wikilink automático para este verbete.
+- **Temas relacionados:**
+  - [[Deriva natural]] — formulação evolutiva proscritiva da viabilidade em Maturana e Varela, sem recurso à otimização.
+  - [[Acoplamento estrutural]] — processo histórico que mantém o encaixe viável entre organismo e meio.
+  - [[Fechamento operacional]] — explica por que a cognição não importa representações externas, exigindo o critério de viabilidade em vez de correspondência.
+  - [[Ação incorporada]] — contrapartida sensório-motora da viabilidade na [[Abordagem enativa]].
+  - [[Processamento Preditivo]] — reinterpreta a viabilidade no vocabulário da minimização da energia livre e da alostase.
+  - [[Donald D. Hoffman]] — converge na crítica à percepção como espelho (*Fitness-Beats-Truth*), ainda que mantenha a aposta metafísica do *realismo consciente*.
+
+[^1]: Glasersfeld, E. von. (1995). *Radical Constructivism: A Way of Knowing and Learning*. Falmer Press. https://doi.org/10.4324/9780203454220. Edição em português: Glasersfeld, E. von. (1996). *Construtivismo Radical: Uma forma de conhecer e de aprender* (F. Oliveira, Trad.). Instituto Piaget.
