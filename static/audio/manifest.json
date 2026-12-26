@@ -19,6 +19,11 @@
     "duration": 267.2,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/amostra": {
+    "url": "static/audio/canteiro-conceitual-amostra-e1fce428.opus",
+    "duration": 123.7,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/anamnese": {
     "url": "static/audio/canteiro-conceitual-anamnese-03cf302e.opus",
     "duration": 321.1,
@@ -27,6 +32,11 @@
   "canteiro-conceitual/análise-dos-juízes": {
     "url": "static/audio/canteiro-conceitual-an-lise-dos-ju-zes-0f83b19c.opus",
     "duration": 284.8,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/análise-fatorial-exploratória": {
+    "url": "static/audio/canteiro-conceitual-an-lise-fatorial-explorat-ria-57ecf50a.opus",
+    "duration": 129.2,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/análise-fatorial": {
@@ -46,7 +56,12 @@
   },
   "canteiro-conceitual/autopoiese": {
     "url": "static/audio/canteiro-conceitual-autopoiese-aac8cafe.opus",
-    "duration": 270.1,
+    "duration": 274.6,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/avaliação-neuropsicológica": {
+    "url": "static/audio/canteiro-conceitual-avalia-o-neuropsicol-gica-787bcc9c.opus",
+    "duration": 172.3,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/avaliação-psicológica": {
@@ -59,9 +74,19 @@
     "duration": 113.6,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/carga-fatorial": {
+    "url": "static/audio/canteiro-conceitual-carga-fatorial-7ee7d142.opus",
+    "duration": 163.3,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/cibernética-de-segunda-ordem": {
+    "url": "static/audio/canteiro-conceitual-cibern-tica-de-segunda-ordem-e9d02204.opus",
+    "duration": 216.6,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/cibernética": {
     "url": "static/audio/canteiro-conceitual-cibern-tica-73a0e2cc.opus",
-    "duration": 370.6,
+    "duration": 385.0,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/ciência-cognitiva": {
@@ -81,7 +106,7 @@
   },
   "canteiro-conceitual/cognição-4e": {
     "url": "static/audio/canteiro-conceitual-cogni-o-4e-7e4d9bea.opus",
-    "duration": 287.9,
+    "duration": 290.6,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/cognição-corporificada": {
@@ -109,6 +134,16 @@
     "duration": 174.7,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/construtivismo-radical": {
+    "url": "static/audio/canteiro-conceitual-construtivismo-radical-07817cf7.opus",
+    "duration": 317.6,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/construtivismo": {
+    "url": "static/audio/canteiro-conceitual-construtivismo-09b71318.opus",
+    "duration": 235.1,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/construto-psicológico": {
     "url": "static/audio/canteiro-conceitual-construto-psicol-gico-a9ad1336.opus",
     "duration": 155.5,
@@ -134,9 +169,34 @@
     "duration": 116.3,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/desejabilidade-social": {
+    "url": "static/audio/canteiro-conceitual-desejabilidade-social-217551e4.opus",
+    "duration": 127.0,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/desvio-padrão": {
     "url": "static/audio/canteiro-conceitual-desvio-padr-o-46b91096.opus",
     "duration": 249.1,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/dificuldade-do-item": {
+    "url": "static/audio/canteiro-conceitual-dificuldade-do-item-95fa9f64.opus",
+    "duration": 194.7,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/discriminação-do-item": {
+    "url": "static/audio/canteiro-conceitual-discrimina-o-do-item-f0086aad.opus",
+    "duration": 181.8,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/entrevista-clínica": {
+    "url": "static/audio/canteiro-conceitual-entrevista-cl-nica-cf7cfcec.opus",
+    "duration": 158.4,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/entrevista-devolutiva": {
+    "url": "static/audio/canteiro-conceitual-entrevista-devolutiva-1ed20029.opus",
+    "duration": 175.9,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/erro-de-medida": {
@@ -144,9 +204,19 @@
     "duration": 265.4,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/erro-padrão-de-mensuração": {
+    "url": "static/audio/canteiro-conceitual-erro-padr-o-de-mensura-o-25886d4d.opus",
+    "duration": 178.4,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/escore-bruto": {
     "url": "static/audio/canteiro-conceitual-escore-bruto-69302b69.opus",
     "duration": 253.3,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/escore-observado": {
+    "url": "static/audio/canteiro-conceitual-escore-observado-4ce77088.opus",
+    "duration": 153.7,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/escore-padrão": {
@@ -157,6 +227,11 @@
   "canteiro-conceitual/escore-t": {
     "url": "static/audio/canteiro-conceitual-escore-t-23111a3e.opus",
     "duration": 233.7,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/escore-total": {
+    "url": "static/audio/canteiro-conceitual-escore-total-d92bb1ce.opus",
+    "duration": 210.1,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/escore-verdadeiro": {
@@ -196,17 +271,27 @@
   },
   "canteiro-conceitual/hexágono-de-sloan": {
     "url": "static/audio/canteiro-conceitual-hex-gono-de-sloan-1804142f.opus",
-    "duration": 456.9,
+    "duration": 464.4,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/hipótese-do-sistema-de-símbolos-físicos": {
     "url": "static/audio/canteiro-conceitual-hip-tese-do-sistema-de-s-mbolos-f-sicos-2209f404.opus",
-    "duration": 329.4,
+    "duration": 331.1,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/index": {
     "url": "static/audio/canteiro-conceitual-index-70c5500f.opus",
     "duration": 1.9,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/intersubjetividade": {
+    "url": "static/audio/canteiro-conceitual-intersubjetividade-21cd8f0d.opus",
+    "duration": 225.3,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/intervalo-de-confiança": {
+    "url": "static/audio/canteiro-conceitual-intervalo-de-confian-a-51bb5a17.opus",
+    "duration": 139.3,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/isomorfismo": {
@@ -224,9 +309,24 @@
     "duration": 308.8,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/mediana": {
+    "url": "static/audio/canteiro-conceitual-mediana-282b3ead.opus",
+    "duration": 90.6,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/medida-por-teoria": {
+    "url": "static/audio/canteiro-conceitual-medida-por-teoria-be6abb5a.opus",
+    "duration": 134.8,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/mente-estendida": {
     "url": "static/audio/canteiro-conceitual-mente-estendida-667b03bb.opus",
     "duration": 175.6,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/média-aritmética": {
+    "url": "static/audio/canteiro-conceitual-m-dia-aritm-tica-cb403c44.opus",
+    "duration": 115.1,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/método-idiográfico": {
@@ -249,6 +349,11 @@
     "duration": 162.0,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/níveis-de-medida": {
+    "url": "static/audio/canteiro-conceitual-n-veis-de-medida-c23224ae.opus",
+    "duration": 145.9,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/operacionalização": {
     "url": "static/audio/canteiro-conceitual-operacionaliza-o-6c893420.opus",
     "duration": 273.9,
@@ -262,6 +367,16 @@
   "canteiro-conceitual/percentil": {
     "url": "static/audio/canteiro-conceitual-percentil-4b26a1e2.opus",
     "duration": 200.8,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/perfil-intraindividual": {
+    "url": "static/audio/canteiro-conceitual-perfil-intraindividual-1bf1b920.opus",
+    "duration": 139.9,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/pontos-ponderados": {
+    "url": "static/audio/canteiro-conceitual-pontos-ponderados-c7a3c520.opus",
+    "duration": 111.6,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/problema-do-aterramento-de-símbolos": {
@@ -281,7 +396,7 @@
   },
   "canteiro-conceitual/psicologia-cognitiva": {
     "url": "static/audio/canteiro-conceitual-psicologia-cognitiva-1b70e0b1.opus",
-    "duration": 357.7,
+    "duration": 362.6,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/psicometria": {
@@ -289,9 +404,14 @@
     "duration": 114.2,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/qi": {
+    "url": "static/audio/canteiro-conceitual-qi-2363c318.opus",
+    "duration": 179.5,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/quarto-chinês": {
     "url": "static/audio/canteiro-conceitual-quarto-chin-s-cb4497af.opus",
-    "duration": 441.1,
+    "duration": 447.1,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/relatório-psicológico": {
@@ -301,7 +421,7 @@
   },
   "canteiro-conceitual/representação-mental": {
     "url": "static/audio/canteiro-conceitual-representa-o-mental-076c58af.opus",
-    "duration": 353.9,
+    "duration": 367.5,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/satepsi": {
@@ -316,7 +436,7 @@
   },
   "canteiro-conceitual/sistemas-dinâmicos": {
     "url": "static/audio/canteiro-conceitual-sistemas-din-micos-9296ef22.opus",
-    "duration": 283.0,
+    "duration": 286.0,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/tabela-normativa": {
@@ -329,6 +449,11 @@
     "duration": 221.3,
     "voice": "pf_dora"
   },
+  "canteiro-conceitual/teorema-da-unicidade": {
+    "url": "static/audio/canteiro-conceitual-teorema-da-unicidade-3c253277.opus",
+    "duration": 116.4,
+    "voice": "pf_dora"
+  },
   "canteiro-conceitual/teoria-clássica-dos-testes": {
     "url": "static/audio/canteiro-conceitual-teoria-cl-ssica-dos-testes-db4a2643.opus",
     "duration": 200.4,
@@ -336,7 +461,7 @@
   },
   "canteiro-conceitual/teoria-computacional-da-mente": {
     "url": "static/audio/canteiro-conceitual-teoria-computacional-da-mente-0dcefd73.opus",
-    "duration": 382.5,
+    "duration": 391.5,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/teoria-da-medida": {
@@ -351,12 +476,17 @@
   },
   "canteiro-conceitual/testagem-psicológica": {
     "url": "static/audio/canteiro-conceitual-testagem-psicol-gica-bdabea3e.opus",
-    "duration": 287.6,
+    "duration": 287.8,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/testagem-universal": {
     "url": "static/audio/canteiro-conceitual-testagem-universal-208959c6.opus",
     "duration": 275.5,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/teste-paralelo": {
+    "url": "static/audio/canteiro-conceitual-teste-paralelo-84277eef.opus",
+    "duration": 130.3,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/teste-psicológico": {
@@ -366,7 +496,17 @@
   },
   "canteiro-conceitual/traço-latente": {
     "url": "static/audio/canteiro-conceitual-tra-o-latente-d46bbab2.opus",
-    "duration": 199.6,
+    "duration": 199.5,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/unicidade": {
+    "url": "static/audio/canteiro-conceitual-unicidade-2af1c6b2.opus",
+    "duration": 117.8,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/unidimensionalidade": {
+    "url": "static/audio/canteiro-conceitual-unidimensionalidade-bbd3da8f.opus",
+    "duration": 132.8,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/validade-aparente": {
@@ -392,6 +532,16 @@
   "canteiro-conceitual/variável": {
     "url": "static/audio/canteiro-conceitual-vari-vel-513e1e1f.opus",
     "duration": 169.4,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/viabilidade": {
+    "url": "static/audio/canteiro-conceitual-viabilidade-cef97b83.opus",
+    "duration": 320.5,
+    "voice": "pf_dora"
+  },
+  "canteiro-conceitual/viés-do-item": {
+    "url": "static/audio/canteiro-conceitual-vi-s-do-item-2980669d.opus",
+    "duration": 137.0,
     "voice": "pf_dora"
   },
   "canteiro-conceitual/zettelkasten": {
@@ -449,6 +599,11 @@
     "duration": 88.4,
     "voice": "pf_dora"
   },
+  "canteiro-de-influências/ernst-von-glasersfeld": {
+    "url": "static/audio/canteiro-de-influ-ncias-ernst-von-glasersfeld-7ec546e1.opus",
+    "duration": 142.2,
+    "voice": "pf_dora"
+  },
   "canteiro-de-influências/francisco-varela": {
     "url": "static/audio/canteiro-de-influ-ncias-francisco-varela-9c2bd6c9.opus",
     "duration": 34.9,
@@ -461,7 +616,12 @@
   },
   "canteiro-de-influências/gregory-bateson": {
     "url": "static/audio/canteiro-de-influ-ncias-gregory-bateson-745486b1.opus",
-    "duration": 41.6,
+    "duration": 44.8,
+    "voice": "pf_dora"
+  },
+  "canteiro-de-influências/heinz-von-foerster": {
+    "url": "static/audio/canteiro-de-influ-ncias-heinz-von-foerster-b6b88170.opus",
+    "duration": 92.0,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/henri-bergson": {
@@ -476,7 +636,7 @@
   },
   "canteiro-de-influências/howard-gardner": {
     "url": "static/audio/canteiro-de-influ-ncias-howard-gardner-890f6337.opus",
-    "duration": 57.1,
+    "duration": 57.0,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/humberto-maturana": {
@@ -499,9 +659,14 @@
     "duration": 49.2,
     "voice": "pf_dora"
   },
+  "canteiro-de-influências/jean-piaget": {
+    "url": "static/audio/canteiro-de-influ-ncias-jean-piaget-254696ac.opus",
+    "duration": 89.5,
+    "voice": "pf_dora"
+  },
   "canteiro-de-influências/jerry-fodor": {
     "url": "static/audio/canteiro-de-influ-ncias-jerry-fodor-c82766dd.opus",
-    "duration": 74.3,
+    "duration": 81.6,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/john-searle": {
@@ -511,12 +676,17 @@
   },
   "canteiro-de-influências/judea-pearl": {
     "url": "static/audio/canteiro-de-influ-ncias-judea-pearl-a645c3ff.opus",
-    "duration": 108.1,
+    "duration": 111.1,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/karl-friston": {
     "url": "static/audio/canteiro-de-influ-ncias-karl-friston-bdc80cc0.opus",
     "duration": 36.1,
+    "voice": "pf_dora"
+  },
+  "canteiro-de-influências/lev-vygotsky": {
+    "url": "static/audio/canteiro-de-influ-ncias-lev-vygotsky-11a47aef.opus",
+    "duration": 99.5,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/lisa-feldman-barrett": {
@@ -526,7 +696,7 @@
   },
   "canteiro-de-influências/margaret-a.-boden": {
     "url": "static/audio/canteiro-de-influ-ncias-margaret-a-boden-7e298e89.opus",
-    "duration": 67.1,
+    "duration": 71.4,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/maxwell-ramstead": {
@@ -551,12 +721,12 @@
   },
   "canteiro-de-influências/noam-chomsky": {
     "url": "static/audio/canteiro-de-influ-ncias-noam-chomsky-ece63472.opus",
-    "duration": 61.6,
+    "duration": 62.8,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/norbert-wiener": {
     "url": "static/audio/canteiro-de-influ-ncias-norbert-wiener-ac8efbb1.opus",
-    "duration": 79.8,
+    "duration": 84.5,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/rodney-brooks": {
@@ -571,7 +741,12 @@
   },
   "canteiro-de-influências/ulric-neisser": {
     "url": "static/audio/canteiro-de-influ-ncias-ulric-neisser-d6b8ad4a.opus",
-    "duration": 66.6,
+    "duration": 70.7,
+    "voice": "pf_dora"
+  },
+  "canteiro-de-influências/w.-ross-ashby": {
+    "url": "static/audio/canteiro-de-influ-ncias-w-ross-ashby-02f1539b.opus",
+    "duration": 88.3,
     "voice": "pf_dora"
   },
   "canteiro-de-influências/walter-pitts": {

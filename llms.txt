@@ -4,7 +4,7 @@
 
 Site: https://alexandre786.github.io/jardim/
 Corpus completo: https://alexandre786.github.io/jardim/llms-full.txt
-Gerado em: 2026-12-26T11:07:43
+Gerado em: 2026-12-26T11:09:58
 
 ## Canteiro Conceitual (110)
 - Consolidado: [export/conceitual.md](https://alexandre786.github.io/jardim/export/conceitual.md)

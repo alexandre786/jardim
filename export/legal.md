@@ -1,7 +1,7 @@
 # Jardim Digital — Canteiro Legal
 
 > Sínteses estruturadas de resoluções do CFP, guias, notas técnicas e leis aplicáveis à psicologia
-> Gerado em: 2026-12-26T11:07:43 | Total de notas: 23
+> Gerado em: 2026-12-26T11:09:58 | Total de notas: 23
 
 ---
 

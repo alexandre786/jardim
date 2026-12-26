@@ -1,6 +1,6 @@
 # Jardim Digital — Corpus Consolidado (llms-full.txt)
 
-Gerado em: 2026-12-26T11:07:43
+Gerado em: 2026-12-26T11:09:58
 Site público: https://alexandre786.github.io/jardim/
 Observação: síntese própria de Alexandre Costa e Silva (fonte secundária; exclui `Canteiro Autoral/`, `diário/`, `Candidatos à escrita/`, `Notebooks.md` e `AGENTS.md`).
 

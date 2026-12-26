@@ -1,7 +1,7 @@
 # Jardim Digital — Canteiro Conceitual
 
 > Conceitos atômicos de avaliação psicológica, psicometria, cognição 4E, processamento preditivo e construtivismo
-> Gerado em: 2026-12-26T11:07:43 | Total de notas: 110
+> Gerado em: 2026-12-26T11:09:58 | Total de notas: 110
 
 ---
 
